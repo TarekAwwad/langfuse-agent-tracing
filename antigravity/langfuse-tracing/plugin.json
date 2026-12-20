@@ -1,0 +1,6 @@
+{
+  "name": "langfuse-tracing",
+  "displayName": "Langfuse Tracing",
+  "version": "0.2.1",
+  "description": "Uploads each Antigravity CLI turn (model calls, token usage, tool calls) to Langfuse as a trace. Config: ~/.gemini/langfuse.json."
+}

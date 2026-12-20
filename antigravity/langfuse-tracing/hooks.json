@@ -1,0 +1,11 @@
+{
+  "langfuse-tracing": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 ./hooks/langfuse_agy.py",
+        "timeout": 30
+      }
+    ]
+  }
+}

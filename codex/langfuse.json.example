@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "public_key": "pk-lf-...",
+  "secret_key": "sk-lf-...",
+  "base_url": "http://localhost:3100",
+  "environment": "local-development",
+  "user_id": "your-user-id",
+  "tags": ["coding-activity", "agent:codex"]
+}

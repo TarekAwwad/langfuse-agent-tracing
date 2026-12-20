@@ -1,0 +1,4 @@
+{
+  "tags": ["coding-activity", "agent:codex", "repo:my-repo"],
+  "metadata": {"repository": "my-repo"}
+}
